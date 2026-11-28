@@ -22,7 +22,7 @@
 global = {
   \key f \major
   \time 6/8
-  \tempo 4. = 85
+  \tempo 4. = 68
 }
 
 sopranoVoice = {
